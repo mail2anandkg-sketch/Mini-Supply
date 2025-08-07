@@ -1,10 +1,10 @@
-# 🛍️ Mini Swiggy - WhatsApp-Based Ordering System
+# 🛍️ Mini Supply - WhatsApp-Based Ordering System
 
 A mini food/goods ordering system like Swiggy, but orders are completed via WhatsApp (no payment gateway, just manual processing).
 
 ## 🚀 Live Demo
 
-**Production URL:** [https://mini-swiggy-whatsapp.vercel.app](https://mini-swiggy-whatsapp.vercel.app)
+**Production URL:** [https://mini-supply-whatsapp.vercel.app](https://mini-supply-whatsapp.vercel.app)
 
 ## 🎯 Features
 
@@ -351,5 +351,6 @@ For support or questions:
 ---
 
 **Built with ❤️ for local businesses and communities**
+
 
 **Live Demo:** [https://mini-swiggy-whatsapp.vercel.app](https://mini-swiggy-whatsapp.vercel.app) 
